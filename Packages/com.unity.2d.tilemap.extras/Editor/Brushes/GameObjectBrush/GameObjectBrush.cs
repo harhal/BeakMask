@@ -821,17 +821,17 @@ namespace UnityEditor.Tilemaps
         ///     GameObject.
         /// </param>
         /// <param name="position">Current selected location of the brush.</param>
-        /// <param name="tool">Current GameObjectBrush::ref::Tool selected.</param>
+        /// <param name="coursor">Current GameObjectBrush::ref::Tool selected.</param>
         /// <param name="executing">Whether brush is being used.</param>
         public override void OnPaintSceneGUI(GridLayout gridLayout, GameObject brushTarget, BoundsInt position,
-            GridBrushBase.Tool tool, bool executing)
+            GridBrushBase.Tool coursor, bool executing)
         {
             var gizmoRect = position;
 
-            if (tool == GridBrushBase.Tool.Paint || tool == GridBrushBase.Tool.Erase)
+            if (coursor == GridBrushBase.Tool.Paint || coursor == GridBrushBase.Tool.Erase)
                 gizmoRect = new BoundsInt(position.min - brush.pivot, brush.size);
 
-            base.OnPaintSceneGUI(gridLayout, brushTarget, gizmoRect, tool, executing);
+            base.OnPaintSceneGUI(gridLayout, brushTarget, gizmoRect, coursor, executing);
         }
 
         /// <summary>

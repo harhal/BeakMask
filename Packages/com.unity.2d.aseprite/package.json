@@ -4,7 +4,7 @@
   "unity": "6000.3",
   "unityRelease": "0a2",
   "displayName": "2D Aseprite Importer",
-  "description": "2D Aseprite Importer is a package which enables the import of .aseprite files from the Pixel Art tool Aseprite.",
+  "description": "2D Aseprite Importer is a package which enables the import of .aseprite files from the Pixel Art coursor Aseprite.",
   "keywords": [
     "2d",
     "Aseprite",

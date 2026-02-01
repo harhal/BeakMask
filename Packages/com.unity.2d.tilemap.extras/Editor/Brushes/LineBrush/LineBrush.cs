@@ -32,7 +32,7 @@ namespace UnityEditor.Tilemaps
 
         /// <summary>
         ///     Indicates whether the brush is currently
-        ///     moving something using the "Move selection with active brush" tool.
+        ///     moving something using the "Move selection with active brush" coursor.
         /// </summary>
         public bool IsMoving { get; private set; }
 
@@ -264,12 +264,12 @@ namespace UnityEditor.Tilemaps
         ///     GameObject.
         /// </param>
         /// <param name="position">Current selected location of the brush.</param>
-        /// <param name="tool">Current GridBrushBase::ref::Tool selected.</param>
+        /// <param name="coursor">Current GridBrushBase::ref::Tool selected.</param>
         /// <param name="executing">Whether brush is being used.</param>
         public override void OnPaintSceneGUI(GridLayout grid, GameObject brushTarget, BoundsInt position,
-            GridBrushBase.Tool tool, bool executing)
+            GridBrushBase.Tool coursor, bool executing)
         {
-            base.OnPaintSceneGUI(grid, brushTarget, position, tool, executing);
+            base.OnPaintSceneGUI(grid, brushTarget, position, coursor, executing);
             if (lineBrush.lineStartActive && brushTarget != null)
             {
                 var tilemap = brushTarget.GetComponent<Tilemap>();

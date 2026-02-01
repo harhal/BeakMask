@@ -2243,7 +2243,7 @@ MonoBehaviour:
   showLineOverlay: 1
   description: 'This is an Annotation marker.
 
-    This Annotation marker has a tool
+    This Annotation marker has a coursor
     tip (Title), a Color, optional vertical line and description area like this.
 
 

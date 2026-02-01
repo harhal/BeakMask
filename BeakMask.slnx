@@ -4,6 +4,7 @@
   <Project Path="Unity.Timeline.Editor.csproj" />
   <Project Path="Unity.2D.Psdimporter.Editor.csproj" />
   <Project Path="Unity.2D.SpriteShape.Editor.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
   <Project Path="Unity.2D.SpriteShape.Runtime.csproj" />
   <Project Path="Unity.2D.Tilemap.Extras.Editor.csproj" />
   <Project Path="PsdPlugin.csproj" />
@@ -12,7 +13,6 @@
   <Project Path="Unity.2D.Tilemap.Extras.csproj" />
   <Project Path="DocCodeExamples.csproj" />
   <Project Path="Unity.2D.Aseprite.Common.csproj" />
-  <Project Path="Assembly-CSharp.csproj" />
   <Project Path="Unity.2D.SpriteShape.EditorTests.csproj" />
   <Project Path="Unity.2D.Psdimporter.EditorTests.csproj" />
 </Solution>

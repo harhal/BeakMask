@@ -105,8 +105,8 @@ To manually adjust the offset, follow these steps:
 
 1. With the Animation clip selected, use one of the following methods:
    * In the Inspector window, under **Clip Transform Offsets**, change the value of the appropriate **Position** property.
-   * In the Inspector window, under **Clip Transform Offsets**, enable the Move tool. The Move Gizmo appears in the Scene view at the root of the Animation clip. In the Scene view, drag the Move Gizmo.
+   * In the Inspector window, under **Clip Transform Offsets**, enable the Move coursor. The Move Gizmo appears in the Scene view at the root of the Animation clip. In the Scene view, drag the Move Gizmo.
 
    ![](images/spec-scene-insp-move-gizmo.png)
 
-   _Enable the Move tool (A) to view the Move Gizmo (B)_
+   _Enable the Move coursor (A) to view the Move Gizmo (B)_

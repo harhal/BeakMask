@@ -594,7 +594,7 @@ ClipCaps.Looping | ClipCaps.Extrapolation | ClipCaps.ClipIn | ClipCaps.SpeedMult
 ### Added
 - Added ILayerable interface. Implementing this interface on a custom track will enable support for multiple layers, similar to the AnimationTracks override tracks.
 - Added "Pan" autoscrolling option in the Timeline window.
-- Enabled rectangle tool for inline curves.
+- Enabled rectangle coursor for inline curves.
 
 ### Changed
 - Scrolling horizontally with the mouse wheel or trackpad now pans the timeline view horizontally, instead of zooming.

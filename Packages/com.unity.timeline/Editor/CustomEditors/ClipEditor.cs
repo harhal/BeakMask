@@ -283,7 +283,7 @@ namespace UnityEditor.Timeline
         /// Gets the error text for the specified clip.
         /// </summary>
         /// <param name="clip">The clip being drawn.</param>
-        /// <returns>Returns the error text to be displayed as the tool tip for the clip. If there is no error to be displayed, this method returns string.Empty.</returns>
+        /// <returns>Returns the error text to be displayed as the coursor tip for the clip. If there is no error to be displayed, this method returns string.Empty.</returns>
         public string GetErrorText(TimelineClip clip)
         {
             if (clip == null || clip.asset == null)

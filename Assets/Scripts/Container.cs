@@ -1,16 +1,34 @@
 using UnityEngine;
 
-public class Container : MonoBehaviour
+public class Container : Interactive
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public override void OnHoverStarts(Coursor coursor) 
     {
-        
+        base.OnHoverStarts(coursor);
     }
 
-    // Update is called once per frame
-    void Update()
+    public override void OnHoverHold(float duration, Coursor coursor)
     {
-        
+        base.OnHoverHold(duration, coursor);
+    }
+
+    public override void OnHoverEnds(float duration, Coursor coursor)
+    {
+        base.OnHoverEnds(duration, coursor);
+    }
+
+    public override void OnClick(Coursor coursor)
+    {
+        base.OnClick(coursor);
+    }
+
+    public override void OnHold(float duration, Coursor coursor)
+    {
+        base.OnHold(duration, coursor);
+    }
+    
+    public override void OnRelease(Coursor coursor)
+    {
+        base.OnRelease(coursor);
     }
 }

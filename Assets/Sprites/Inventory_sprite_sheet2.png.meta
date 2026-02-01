@@ -158,12 +158,12 @@ TextureImporter:
       name: Inventory_sprite_sheet2_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 254
-        width: 176
-        height: 106
+        x: 1
+        y: 255
+        width: 174
+        height: 104
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -180,12 +180,12 @@ TextureImporter:
       name: Inventory_sprite_sheet2_1
       rect:
         serializedVersion: 2
-        x: 0
-        y: 148
-        width: 176
-        height: 106
+        x: 177
+        y: 255
+        width: 174
+        height: 104
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -202,12 +202,12 @@ TextureImporter:
       name: Inventory_sprite_sheet2_2
       rect:
         serializedVersion: 2
-        x: 138
-        y: 248
-        width: 55
-        height: 29
+        x: 357
+        y: 245
+        width: 281
+        height: 114
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -224,12 +224,12 @@ TextureImporter:
       name: Inventory_sprite_sheet2_3
       rect:
         serializedVersion: 2
-        x: 176
-        y: 254
-        width: 176
-        height: 106
+        x: 1
+        y: 149
+        width: 174
+        height: 104
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -246,12 +246,12 @@ TextureImporter:
       name: Inventory_sprite_sheet2_4
       rect:
         serializedVersion: 2
-        x: 176
-        y: 148
-        width: 176
-        height: 106
+        x: 177
+        y: 149
+        width: 174
+        height: 104
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -268,12 +268,12 @@ TextureImporter:
       name: Inventory_sprite_sheet2_5
       rect:
         serializedVersion: 2
-        x: 356
-        y: 244
-        width: 283
-        height: 116
+        x: 422
+        y: 48
+        width: 217
+        height: 195
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -290,12 +290,12 @@ TextureImporter:
       name: Inventory_sprite_sheet2_6
       rect:
         serializedVersion: 2
-        x: 138
-        y: 140
-        width: 55
-        height: 29
+        x: 1
+        y: 32
+        width: 174
+        height: 104
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -312,12 +312,12 @@ TextureImporter:
       name: Inventory_sprite_sheet2_7
       rect:
         serializedVersion: 2
-        x: 240
-        y: 93
-        width: 95
-        height: 54
+        x: 177
+        y: 1
+        width: 63
+        height: 124
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -334,12 +334,12 @@ TextureImporter:
       name: Inventory_sprite_sheet2_8
       rect:
         serializedVersion: 2
-        x: 421
-        y: 47
-        width: 219
-        height: 197
+        x: 241
+        y: 94
+        width: 93
+        height: 52
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -356,12 +356,12 @@ TextureImporter:
       name: Inventory_sprite_sheet2_9
       rect:
         serializedVersion: 2
-        x: 0
-        y: 31
-        width: 176
-        height: 106
+        x: 241
+        y: 40
+        width: 93
+        height: 52
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -378,12 +378,12 @@ TextureImporter:
       name: Inventory_sprite_sheet2_10
       rect:
         serializedVersion: 2
-        x: 176
-        y: 0
-        width: 65
-        height: 126
+        x: 349
+        y: 39
+        width: 54
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -400,12 +400,12 @@ TextureImporter:
       name: Inventory_sprite_sheet2_11
       rect:
         serializedVersion: 2
-        x: 240
-        y: 39
-        width: 95
-        height: 54
+        x: 350
+        y: 9
+        width: 53
+        height: 27
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -422,12 +422,12 @@ TextureImporter:
       name: Inventory_sprite_sheet2_12
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 9
-        height: 9
+        x: 1
+        y: 1
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -444,12 +444,12 @@ TextureImporter:
       name: Inventory_sprite_sheet2_13
       rect:
         serializedVersion: 2
-        x: 9
-        y: 2
-        width: 10
-        height: 7
+        x: 10
+        y: 3
+        width: 8
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -466,12 +466,12 @@ TextureImporter:
       name: Inventory_sprite_sheet2_14
       rect:
         serializedVersion: 2
-        x: 19
-        y: 3
-        width: 10
-        height: 6
+        x: 20
+        y: 4
+        width: 8
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -488,7 +488,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a2a5bee5d9a627640af03e695871e64a
     internalID: 0
     vertices: []
     indices: 
@@ -496,7 +496,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Inventory_sprite_sheet2_0: -8789698430419579918
       Inventory_sprite_sheet2_1: -6902326806321071254

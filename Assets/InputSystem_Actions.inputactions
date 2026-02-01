@@ -25,6 +25,15 @@
                     "initialStateCheck": false
                 },
                 {
+                    "name": "Release",
+                    "type": "Button",
+                    "id": "38153494-b104-4e29-9701-b266d4d7c994",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "Press(behavior=1)",
+                    "initialStateCheck": false
+                },
+                {
                     "name": "Coursor",
                     "type": "Value",
                     "id": "2958395c-0f6b-4adb-9069-3b1b43913b01",
@@ -237,6 +246,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "PowerV",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "ee2c8049-7d33-4621-9b7b-a73b0b4d7204",
+                    "path": "<Pointer>/press",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Release",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

@@ -11,7 +11,7 @@ Create a Sprite Shape Profile from the Editor main menu (menu: __Assets > Create
 | **Fill**                                                     | -                                                            |
 | **Texture**                                                  | Set the Texture to be used as a Fill to this field. Has no effect if the **Open Ended** property in the **Sprite Shape Controller** settings is enabled. |
 | **Offset**                                                   | Determines the border offset at the edges of the Fill texture. |
-| ![Angle Range tool](images/v1.1-AngleRange.png)**Angle Ranges (tool)** | Use this tool to create Angle Ranges and assign Sprites to those ranges. |
+| ![Angle Range coursor](images/v1.1-AngleRange.png)**Angle Ranges (coursor)** | Use this coursor to create Angle Ranges and assign Sprites to those ranges. |
 | **Start (degrees)**                                          | Enter the starting angle for the selected Angle Range in degrees. |
 | **End (degrees)**                                            | Enter the ending angle for the selected Angle Range in degrees. |
 | **Order**                                                    | Determines the display priority when Sprites intersect. Sprites with higher values are rendered above lower ones. |
@@ -31,12 +31,12 @@ Use the __Closed Shape__ preset Profile to create Shapes that encompass an enclo
 
 Drag the Closed Shape Profile into the Scene view to automatically generate a Sprite Shape with __Open Ended__ disabled in its __Sprite Shape Controller__ settings. The Closed Shape Profile's preset Angle Ranges create a square Sprite Shape by default.
 
-A key feature of the __Sprite Shape Profile__ is the Angle Ranges tool. Assigning an Angle Range determines what Sprite is displayed at specific angles, as the Sprite Shape is deformed in the Scene.
+A key feature of the __Sprite Shape Profile__ is the Angle Ranges coursor. Assigning an Angle Range determines what Sprite is displayed at specific angles, as the Sprite Shape is deformed in the Scene.
 
 ## Creating Angle Ranges
 
 ### Method 1:
-To create an Angle Range, click the __Create Range__ button at the bottom of the Angle Ranges tool.
+To create an Angle Range, click the __Create Range__ button at the bottom of the Angle Ranges coursor.
 
 The __Create Range__ button is only visible if the __Preview Handle__ is over an area without an Angle Range.
 
@@ -46,13 +46,13 @@ Another way is to hover your cursor over an empty area of the Angle Range circle
 
 
 ### Editing the Angle Range degrees
-The range covered by the currently selected Angle Range is displayed at the bottom of the tool.
+The range covered by the currently selected Angle Range is displayed at the bottom of the coursor.
 
-You can edit a range by entering new values into __Start__ and __End__, or drag either endpoint of the tool to the desired angles. A range cannot be extended into an existing neighboring range. To delete an Angle Range, select the range and then press the __Del/Delete__ key.
+You can edit a range by entering new values into __Start__ and __End__, or drag either endpoint of the coursor to the desired angles. A range cannot be extended into an existing neighboring range. To delete an Angle Range, select the range and then press the __Del/Delete__ key.
 
 ## Assigning Sprites
 
-After creating the Angle Ranges, the next step is to assign Sprites to those ranges. The __Sprites__ list is found beneath the __Angle Ranges__ tool. It lists all the Sprites assigned to the selected range.
+After creating the Angle Ranges, the next step is to assign Sprites to those ranges. The __Sprites__ list is found beneath the __Angle Ranges__ coursor. It lists all the Sprites assigned to the selected range.
 
 To add Sprites to the list, click the __+__ icon to insert a new row to the list.  Click the circle icon next to the empty row to open the __Object Picker__ window, which displays all available Sprites in the project.
 
@@ -62,4 +62,4 @@ Drag the leftmost ends of the rows up or down to reorder the list, which changes
 
 ## Previewing Sprites of multiple Angle Ranges
 
-After assigning Sprites to multiple __Angle Ranges__, rotate the Preview Handle around the Angle Range tool to preview the Sprites assigned those ranges.
+After assigning Sprites to multiple __Angle Ranges__, rotate the Preview Handle around the Angle Range coursor to preview the Sprites assigned those ranges.
